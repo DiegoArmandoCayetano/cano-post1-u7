@@ -94,6 +94,6 @@ http://localhost:8080/productos
 
 ## 👨‍💻 Autor
 
-**Tu Nombre**
+Diego Armando Cayetano Bautista Cano
 
 ---
